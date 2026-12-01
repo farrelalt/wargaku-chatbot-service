@@ -1,0 +1,297 @@
+PANDUAN
+APLIKASI
+WARGAKU
+WARGAKU.SURABAYA.GO.ID
+PEMERINTAH KOTA SURABAYA
+DINAS KOMUNIKASI DAN INFORMATIKA
+HALAMAN
+UTAMA
+WARGAKU
+WARGAKU.SURABAYA.GO.ID
+Berikut adalah tampilan dari Halaman Utama Aplikasi WargaKu, WargaKu terdiri dari sekumpulan layanan untuk Warga
+Surabaya meliputi layanan Kemiskinan, Kesehatan, Pendidikan, Pengaduan dan Informasi dan layanan Perizinan beserta
+informasi mengenai Agenda Kota di Kota Surabaya.
+Layanan Kesehatan:
+E-Health: Layanan pendaftaran antrean pasien di Puskesmas dan Rumah Sakit
+di Kota Surabaya.
+Puskesmas: Layanan informasi mengenai lokasi dan fasilitas kesehatan di Kota
+Surabaya.
+Sayang Warga: Sistem layanan pendampingan dan perlindungan warga Kota
+Surabaya.
+Puskeswan: Layanan kesehatan hewan & kesiagaan darurat dalam menghadapi
+wabah penyakit hewan.
+Layanan Kemiskinan:
+Cek Gamis: Layanan informasi terkait status kemiskinan di Kota Surabaya.
+Permohonan Alat Bantu Disabilitas: Permohonan alat bantu disabilitas bagi
+penyandang disabilitas kategori keluarga miskin.
+Penerbitan SKKM: Permohonan penerbitan Surat Keterangan Miskin untuk
+keluarga miskin yang terdata.
+Layanan Pendidikan:
+PPDB: Layanan dan Informasi Penerimaan Peserta Didik Baru terkait
+pendaftaran dan validasi peserta didik baru.
+Portal Pelayanan Dispendik: Pelayanan dengan menggunakan TI yang dikemas
+dalam portal pelayanan online Dinas Pendidikan Kota Surabaya.
+Surabaya Belajar: Layanan publikasi karya ilmiah yang dibuat oleh guru-guru
+untuk masyarakat untuk dijadikan sebagai referensi pembelajaran.
+Sinau Bareng: Pendampingan belajar di berbagai RW & memberi kesempatan
+pada mahasiswa, guru untuk peduli terhadap Pendidikan di Kota Surabaya.
+Rapor Online: Layanan penyimpanan dan olah nilai ujian dari peserta didik yang
+digunakan menjadi rapor digital.
+Try Out Online: Layanan latihan soal untuk menghadapi Ujian Nasional dan
+simulasi kesesuaian dengan sistem UNBK.
+SIPUS: Sistem Informasi Perpustakaan & Katalog Online merupakan layanan
+untuk memudahkan akses dan informasi perpustakaan bagi masyarakat Kota
+Surabaya.
+Layanan Perizinan:
+SSW Alfa: Surabaya Single Window Alfa merupakan layanan pengajuan
+permohonan izin secara mandiri dengan sistem daring.
+KNG: Klampid New Generation merupakan layanan pengurusan administrasi
+kependudukan secara online mencakup perkawinan, kelahiran, kematian, pindah
+& datang.
+Peta Potensi Investasi: Informasi potensi pengembangan berbagai sektor
+ekonomi di Kota Surabaya.
+Antrian Pelayanan Kecamatan dan Kelurahan: Antrian pendaftaran layanan di
+Kecamatan dan Kelurahan di Kota Surabaya.
+Data Investasi: Layanan perhitungan laporan tahunan terkait realisasi investasi
+secara real time di Kota Surabaya.
+eReklame: Perizinan reklame secara online untuk jenis reklame permanen
+dengan luas bidang lebih dari 8m² dan reklame megatron.
+eRusun: Pengelolaan Rumah Susun Sewa Kota Surabaya untuk warga Kota
+Surabaya dalam memenuhi kebutuhan hunian yang layak & terjangkau.
+Layanan Pengaduan & Informasi:
+SKM: Survei Kepuasan Masyarakat terhadap layanan di Pemerintah Kota
+Surabaya.
+PPID: Layanan Permohonan Informasi dan Dokumentasi di Lingkungan
+Pemerintah Kota Surabaya.
+ASSiK: Arek Suroboyo Siap Kerjo merupakan layanan informasi seputar
+lowongan pekerjaan dan bursa kerja di Kota Surabaya.
+Media Center: Layanan penyampaian pengaduan masyarakat di Kota
+Surabaya.
+Iwak Peyek: Iki Wadul Proyek merupakan layanan penyampaian
+pengaduan dan manajemen proyek di Kota Surabaya.
+JDIH: Sarana untuk memberikan informasi hukum kepada masyarakat
+secara cepat, mudah, akurat, dan lengkap.
+Golden Melon: Registrasi online kunjungan edukasi dan pelatihan budidaya
+pertanian bagi masyarakat Kota Surabaya.
+Pemesanan Koridor: Sebuah ruang kerja bersama yang bertujuan
+mewadahi inovasi dan kolaborasi anak muda kreatif di Kota Surabaya.
+Surabaya Tourism: Layanan informasi terkait kegiatan, destinasi pariwisata
+dan kebudayaan di Kota Surabaya.
+Tiket Wisata: Pemesanan tiket berbasis online bagi masyarakat untuk
+menikmati obyek wisata Kota Surabaya.
+BLC: Broadband Learning Center merupakan pelatihan komputer gratis
+yang tersebar di seluruh Kota Surabaya.
+SITs CCTV: Layanan CCTV terintegrasi untuk memantau jalan raya di
+beberapa ruas jalan Kota Surabaya di gawai android.
+Aplikasi Go Bis: Pemantauan pergerakan bis dan mengetahui jarak tempuh
+antar halte suroboyo bus di gawai android.
+LAYANAN
+WARGAKU
+WARGAKU.SURABAYA.GO.ID
+Layanan SSO pada aplikasi WargaKu terbagi menjadi ke dalam 2
+kategori. Yaitu aplikasi yang memerlukan otorisasi (perlu login)
+dan aplikasi yang tidak memerlukan login.
+Untuk menggunakan layanan WargaKu yang tidak diperlukan
+akses login ke aplikasi yang dituju, sebagai contoh menggunakan
+aplikasi E-Health. Pilih kategori kesehatan dan pilih tombol
+aplikasi E-Health.
+Selanjutnya akan dialihkan menuju ke aplikasi yang dituju. Ikuti
+alur masing-masing aplikasi yang dituju untuk dapat
+menggunakan layanannya. Langkah-langkah tersebut dapat
+digunakan kembali pada aplikasi yang tidak diperlukan akses
+login ke aplikasi yang dituju.
+1.
+2.
+3.
+Untuk menggunakan layanan WargaKu yang diperlukan
+akses login ke aplikasi yang dituju, sebagai contoh
+menggunakan aplikasi SSW Alfa. Pilih kategori perizinan
+dan pilih tombol aplikasi SSW Alfa.
+Selanjutnya akan muncul notifikasi untuk permintaan
+otorisasi akses ke aplikasi yang dituju. Pilih tombol “Iya”
+untuk memberikan persetujuan otorisasi untuk mengakses
+aplikasi yang dituju.
+Setelah otorisasi berhasil maka selanjutnya akan dialihkan
+menuju ke aplikasi yang dituju. Selanjutnya apabila belum
+memiliki akun di aplikasi yang dituju, maka akan diarahkan untuk
+membuat akun sesuai dengan data yang telah didaftarkan di
+WargaKu dengan masing-masing mekanisme aplikasi terkait.
+Langkah-langkah tersebut dapat digunakan kembali pada
+aplikasi yang diperlukan akses login ke aplikasi yang dituju.
+3.
+1.
+2.
+Untuk memudahkan penggunaan Layanan WargaKu,
+terdafat fitur Bookmark untuk menyimpan Layanan
+WargaKu yang sering digunakan. Pilih tombol Bookmark
+yang terdapat pada masing-masing layanan menyesuaikan
+dengan frekuensi kegunaan layanan.
+Selanjutnya akan ditampilkan kumpulan hasil Bookmark Layanan
+Wargaku yang telah dipilih dan telah disesuaikan dengan
+frekuensi kegunaan layanan pada masing-masing pengguna.
+3.
+1.
+2.
+Untuk melihat hasil Bookmark pada Layanan WargaKu
+dapat dilihat pada Fitur Manajemen User pada menu
+Bookmark.
+AGENDA
+KOTA
+WARGAKU
+WARGAKU.SURABAYA.GO.ID
+Setelah memilih Agenda Kota atau Event, maka akan
+muncul detail informasi mengenai kegiatan-kegiatan
+tersebut.
+Selanjutnya akan ditampilkan Agenda
+Kota atau Event yang sedang berjalan di
+Kota Surabaya. Untuk pelaksanaan
+Agenda Kota atau Event dapat diurutkan
+berdasarkan nama, tanggal, bulan, tahun
+kategori, dll. Pilih Agenda Kota atau
+Event yang tersedia untuk mengetahui
+detail dan informasinya.
+Untuk mendapatkan informasi seputar
+kegiatan Agenda Kota di Kota Surabaya,
+dapat menggunakan menu “Agenda
+Kota”.
+1.
+2.
+3.
+MERUBAH
+PASSWORD
+WARGAKU
+WARGAKU.SURABAYA.GO.ID
+Untuk melakukan perubahan Kata Sandi pada saat menggunakan
+Aplikasi WargaKu, pilih Menu “Ubah Password” pada Menu Profil
+di Halaman Utama.
+1.
+2.
+3.
+4.
+Berikut adalah tampilan untuk merubah kata sandi, terdapat
+formulir yang harus dilengkapi untuk melakukan perubahan kata
+sandi. Antara lain Password Lama, Password Baru dan Konfirmasi
+Password Baru.
+Selanjutnya masukan kata sandi lama diikuti dengan kata sandi
+baru beserta konfirmasi kata sandi baru. Pilih tombol “Update”
+untuk melakukan konfirmasi perubahan kata sandi.
+Berikut adalah tampilan notifikasi perubahan kata sandi berhasil
+dilakukan. Untuk dapat menggunakan Aplikasi Wargaku kembali,
+gunakan NIK dan kata sandi baru yang telah diperbarui.
+FITUR LUPA
+PASSWORD
+WARGAKU
+WARGAKU.SURABAYA.GO.ID
+A
+p
+a
+bil
+a
+dik
+e
+m
+u
+dia
+n
+h
+a
+ri ditemukan kendala lupa kata sandi pada saat menggunakan aplikasi WargaKu,. Pilih tombol “Lupa Password” untuk dialihkan menuju fitur lupa kata sandi. Masukan email yang telah didaftarkan pada aplikasi WargaKu dan pilih tombol “Kirim Email” untuk mendapatkan tautan untuk melakukan reset kata sandi. S
+e
+l
+a
+n
+j
+u
+t
+n
+y
+a
+k
+a
+n
+m
+u
+n
+c
+u
+l
+n
+o
+tifik
+a
+si bahwa tautan untuk melakukan reset kata sandi telah di kirim ke email yang telah didaftarkan. Untuk melakukan reset kata sandi , buka kembali email yang telah didaftarkan. Pastikan untuk menerima tautan reset kata sandi dengan memeriksa kotak masuk atau folder spam di email yang telah didaftarkan. Pilih tombol “Reset Password” dan atau pilih URL yang tersedia untuk melakukan reset kata sandi. 1. 2. 3. 4.
+Setelah memilih tombol / tautan Reset Password pada
+email yang telah didaftarkan untuk aplikasi WargaKu,
+maka akan dialihkan ke dalam fitur ubah suai kata sandi.
+Masukan Password baru dengan minimal 6 karakter.
+Selanjutnya pilih tombol “Simpan” untuk mengkonfirmasi
+password baru telah dibuat.
+5.
+6.
+Selanjutnya akan muncul notifikasi kata sandi sudah
+direset / diperbarui. Untuk menggunakan atau login
+kembali pada aplikasi WargaKu, masukan email yang
+telah didaftarkan, kata sandi yang telah diperbarui dan
+lengkapi captcha yang tersedia. WargaKu siap untuk
+digunakan kembali.
+WARGAKU.SURABAYA.GO.ID
+PENGADUAN
+WARGA
+Apabila telah memiliki atau telah berhasil mendaftarkan
+akun di Aplikasi Media Center, selanjutnya akan
+dialihkan menuju halaman Pengaduan. Pilih tombol
+“Tambah Pengaduan” untuk mulai menggunakan atau
+membuat pengaduan.
+Untuk menggunakan Layanan Pengaduan pada Wargaku,
+dapat menggunakan fitur cari aplikasi dengan kata kunci
+“Pengaduan” di kolom pencarian atau di layanan dengan
+Kategori Pengaduan & Informasi.
+1.
+2.
+Untuk membuat Pengaduan Baru, lengkapi kebutuhan data yang
+terdapat pada formulir, antara lain:
+Kategori Pengaduan
+Topik Pengaduan
+Jenis Topik Pengaduan
+Instansi Perangkat Daerah
+3.
+4.
+Isi Pengaduan
+Lokasi Kejadian
+Lampiran Data Dukung (Foto)
+Dalam Pengaduan, sesuaikan Kategori, Topik, Instansi dan Detail
+Pengaduan sesuai dengan kendala yang dialami masing-masing.
+Masukan Alamat Lengkap Lokasi Kejadian atau dapat melalui fitur
+taging pada peta serta pilih detail Kecamatan dan Kelurahan pada
+Lokasi Kejadian Pengaduan. Lampirkan aduan dengan dokumentasi
+berupa foto (format .jpg) dengan maksimal ukuran file sebesar 1MB.
+Apabila data pengaduan sudah terpenuhi, pilih tombol “Submit
+Pengaduan” untuk mengirim dan mengkonfirmasi pengaduan.
+Berikut adalah tampilan Halaman Pengaduan setelah
+terdapat pengaduan yang berhasil dibuat. Pengaduan akan
+ditujukan kepada OPD terkait untuk selanjutnya dapat
+menindaklanjuti permasalahan sebagaimana mestinya. Untuk
+memantau progress pengaduan, terdapat Status Pengaduan
+untuk memantau sejauh mana pengaduan ditangani. Untuk
+melihat kembali detail pengaduan yang dibuat, pilih tombol
+“Lihat Detail”.
+Berikut adalah tampilan Detail Pengaduan yang telah dibuat.
+Pada menu ini terdapat semua informasi yang telah dimuat
+sebelumnya. Di menu ini juga terdapat fitur Diskusi berupa
+Kolom Chat yang dapat digunakan untuk melakukan
+komunikasi dua arah antara Pihak Pelapor dan Pihak yang
+Menangani Laporan. Pengaduan dapat dihapus dengan memilih
+tombol “Hapus Pengaduan” selama status pengaduan masih
+Belum Ditanggapi oleh Admin OPD.
+5.
+6.
+Berikut adalah contoh tampilan detail pengaduan yang
+telah ditindaklanjuti oleh para OPD terkait sebagai Pihak
+yang Menangani Laporan. Apabila kemudian tindak lanjut
+telah menjawab permasalahan, maka pengaduan akan
+disudahi dan Status Pengaduan akan berubah menjadi
+“Selesai”.
+Langkah-langkah tersebut dapat digunakan kembali untuk
+membuat pengaduan, melakukan monitoring pengaduan
+dan keperluan lain-lainnya di Aplikasi WargaKu.
+7. 8.

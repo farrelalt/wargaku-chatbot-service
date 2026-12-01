@@ -1,0 +1,11 @@
+# Contoh: jalankan layanan chatbot di samping WargaKu (lingkungan UJI, bukan produksi).
+# Di .env Laravel: CHATBOT_SERVICE_URL=http://chatbot:8100
+services:
+  chatbot:
+    build: ./chatbot-service
+    env_file: ./chatbot-service/.env
+    volumes:
+      - ./chatbot-service/data:/app/data
+    expose:
+      - "8100"          # hanya jaringan internal; JANGAN dipublikasikan ke internet
+    restart: unless-stopped

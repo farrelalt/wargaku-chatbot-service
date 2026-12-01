@@ -1,0 +1,209 @@
+function cek_status_berkas_tdpr_data(a, e) {
+    $(e).html('loading...'), $.post("interface/cek_status_berkas_tdpr_data.php", {
+        nomor: a
+    }, function (a) {
+        $(e).html(a)
+    })
+}
+
+function cek_status_berkas_tdpr(a) {
+    $(a).html('loading...'), $.post("interface/cek_status_berkas_tdpr.php", {}, function (e) {
+        $(a).html(e)
+    })
+}
+
+function cek_status_berkas_reklame(token, a, e, url) {
+    $(e).html('loading...');
+    $.post(url, {
+        _token : token, 
+        no_formulir: a
+    }, function (a) {
+        $(e).html(a)
+    })
+}
+
+function cek_status_berkas(a) {
+    $(a).html('loading...'), $.post("interface/cek_status_berkas.php", {}, function (e) {
+        $(a).html(e)
+    })
+}
+
+function addKoma(a) {
+    x = (a += "").split("."), x1 = x[0], x2 = x.length > 1 ? "," + x[1] : "";
+    for (var e = /(\d+)(\d{3})/; e.test(x1);) x1 = x1.replace(e, "$1.$2");
+    return x1 + x2
+}
+
+function hitungretribusi() {
+    var a = $("#simulasiJumlahSisi").val();
+    a >= 1 ? $(".divSisi1").show() : $(".divSisi1").hide(), a >= 2 ? $(".divSisi2").show() : $(".divSisi2").hide(), a >= 3 ? $(".divSisi3").show() : $(".divSisi3").hide(), a >= 4 ? $(".divSisi4").show() : $(".divSisi4").hide();
+    var e = $("#panjang1").val().replace(/,/g, ".") * $("#lebar1").val().replace(/,/g, ".");
+    $("#luas1").val(e);
+    var t = $("#panjang2").val().replace(/,/g, ".") * $("#lebar2").val().replace(/,/g, ".");
+    $("#luas2").val(t);
+    var i = $("#panjang3").val().replace(/,/g, ".") * $("#lebar3").val().replace(/,/g, ".");
+    $("#luas3").val(i);
+    var s = $("#panjang4").val().replace(/,/g, ".") * $("#lebar4").val().replace(/,/g, ".");
+    $("#luas4").val(s);
+    var l = 0,
+        n = 0,
+        o = 0,
+        r = 0,
+        u = 0,
+        d = 0,
+        c = 0,
+        m = 0;
+    e >= 8 ? e > 30 ? n = 600000 * (l = e - 30) : (l = 0, n = 0) : (e = 0, l = 0), t >= 8 ? t > 30 ? r = 600000 * (o = t - 30) : (o = 0, r = 0) : (t = 0, o = 0), i >= 8 ? i > 30 ? d = 600000 * (u = i - 30) : (u = 0, d = 0) : (i = 0, u = 0), s >= 8 ? s > 30 ? m = 600000 * (c = s - 30) : (c = 0, m = 0) : (s = 0, c = 0);
+    var p = 0;
+    a >= 1 && e > 0 && (p += n + 4500000), a >= 2 && t > 0 && (p += r + 4500000), a >= 3 && i > 0 && (p += d + 4500000), a >= 4 && s > 0 && (p += m + 4500000), $("#hasilLuas1").html(addKoma(e.toFixed(2))), $("#hasilLuas2").html(addKoma(t.toFixed(2))), $("#hasilLuas3").html(addKoma(i.toFixed(2))), $("#hasilLuas4").html(addKoma(s.toFixed(2))), $("#hasilKelebihanLuas1").html(addKoma(l.toFixed(2))), $("#hasilKelebihanLuas2").html(addKoma(o.toFixed(2))), $("#hasilKelebihanLuas3").html(addKoma(u.toFixed(2))), $("#hasilKelebihanLuas4").html(addKoma(c.toFixed(2))), $("#hasilBiayaKelebihanLuas1").html(addKoma(n.toFixed(2))), $("#hasilBiayaKelebihanLuas2").html(addKoma(r.toFixed(2))), $("#hasilBiayaKelebihanLuas3").html(addKoma(d.toFixed(2))), $("#hasilBiayaKelebihanLuas4").html(addKoma(m.toFixed(2))), $("#hasilTotalRetribusi").html(addKoma(p.toFixed(2)))
+}
+
+function alertKu2(a, e, t) {
+    var i = "#FF5722";
+    "success" == a && (i = "#4CAF50"), swal({
+        html: !0,
+        title: e,
+        text: t,
+        confirmButtonColor: i,
+        type: a
+    })
+}
+
+function alertKu(a, e) {
+    var t = "#FF5722";
+    "success" == a && (t = "#4CAF50"), swal({
+        html: !0,
+        title: e,
+        text: "",
+        confirmButtonColor: t,
+        type: a
+    })
+}
+
+function _(a) {
+    return document.getElementById(a)
+}
+
+function tgl(a) {
+    $(a).toggle()
+}
+
+function openModal(a) {
+    $(a).modal("show")
+}
+
+function openModalIndex(a) {
+    $(a).modal("show")
+}
+
+function closeModal(a) {
+    $(a).modal("hide")
+}
+
+function closeBgModal() {
+    $(document.body).removeClass("modal-open"), $(".modal-backdrop").remove()
+}
+
+function login() {
+    u = $("#u").val(), p = $("#p").val(), $("#tempat_pesan").html('loading...');
+    var a = "interface/" + arguments.callee.name + ".php";
+    $.ajax({
+        url: a,
+        type: "POST",
+        data: {
+            u: u,
+            p: p
+        },
+        success: function (a) {
+            var e = JSON.parse(a);
+            "0" == e.sukses ? $("#tempat_pesan").html("username atau password salah") : window.location.replace(e.folder + ".php")
+        }
+    })
+}
+
+function loginNew() {
+    u = $("#u").val(), p = $("#p").val(), 
+    $("#tempat_pesan").html('<img src="../assets/images/loading.gif">');
+    $.ajax({
+        url: "../interface/login.php",
+        type: "POST",
+        data: {
+            u: u,
+            p: p
+        },
+        success: function (a) {
+            if (u == 'hamdiramadhan') {
+                $("#tempat_pesan").html(a);
+            }
+            var e = JSON.parse(a);
+            "0" == e.sukses ? $("#tempat_pesan").html("username atau password salah") : window.location.replace("../" + e.folder + ".php")
+        },
+        error: function (jXHR, textStatus, errorThrown) {
+            $("#tempat_pesan").html("username atau password salah");
+        }
+    })
+}
+
+function logout() {
+    var a = "interface/" + arguments.callee.name + ".php";
+    $.ajax({
+        url: a,
+        type: "POST",
+        data: {},
+        success: function (a) {
+            "success" == a && (alert("logout berhasil"), window.location.replace("index.php"))
+        }
+    })
+}
+
+function dp(a) {
+    var e = a;
+    if (a.search("'") > -1) {
+        for (e = a.split("'"), a = "", i = 0; i < e.length - 1; i++) a += e[i] + "`";
+        e = a += e[e.length - 1]
+    }
+    return e
+}
+
+function isiModalIjinBaru(a) {
+    var e = "interface/" + arguments.callee.name + ".php";
+    $.ajax({
+        url: e,
+        type: "POST",
+        data: {},
+        success: function (a) {}
+    })
+}
+var l = null;
+
+function forget_pass() {
+    if ((l = Ladda.create(document.querySelector(".btnConfirmHamdiPass"))).start(), u = $("#u").val(), e = $("#e").val(), $("#tempat_pesan").html('<img src="../assets/images/loading.gif">'), "" == u || "" == e) l.stop(), $("#tempat_pesan").html("Isi data dengan lengkap");
+    else {
+        var a = "../interface/" + arguments.callee.name + ".php";
+        $.ajax({
+            url: a,
+            type: "POST",
+            data: {
+                u: u,
+                e: e
+            },
+            success: function (a) {
+                "success" == a ? kirimEmailPass(u, e) : ($("#tempat_pesan").html(a), l.stop())
+            }
+        })
+    }
+}
+
+function kirimEmailPass(a, e) {
+    $.post("../webservice/ws_kirim_email_pass.php", {
+        act: "kirimEmail",
+        e: e,
+        u: a
+    }, function (a) {
+        $("#tempat_pesan").html('Password baru telah dikirim ke email tersebut, silahkan <a href="../login/">login</a> kembali '), l.stop()
+    })
+}
+
+function goToIndex() {
+    window.location.replace("index.php")
+}

@@ -1,0 +1,5 @@
+# Satu regex per baris. Baris teks yang COCOK PENUH dibuang saat pembersihan (python re, tanpa membedakan huruf).
+# Contoh (hapus tanda # untuk mengaktifkan):
+# dr\. .*
+# Kec\. .*, Kel\. .*
+# (Registrasi|Verifikasi|Reset|Ubah) .*

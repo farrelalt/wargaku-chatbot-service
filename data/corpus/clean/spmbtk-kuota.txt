@@ -1,0 +1,23 @@
+Kuota | SPMB TKN DINAS PENDIDIKAN KOTA SURABAYA
+
+Kuota
+
+Halaman Utama
+
+Panduan
+
+Kuota
+
+Kuota Sekolah
+
+No | Lembaga | Kecamatan | Kuota SPMB
+Kelompok A | Kelompok B
+Reguler | Inklusi | Total | Reguler | Inklusi | Total
+1 | TK NEGERI PEMBINA | Wonocolo | 56 | 4 | 60 | 1 | 0 | 1
+2 | TK NEGERI PEMBINA II | Gubeng | 28 | 2 | 30 | 0 | 0 | 0
+3 | TK NEGERI BUNG KARNO | Bubutan | 13 | 1 | 14 | 0 | 0 | 0
+4 | KB NEGERI BUNG KARNO | Bubutan | 11 | 1 | 12 | 0 | 0 | 0
+5 | TPA NEGERI BUNG KARNO | Bubutan | 1 | 0 | 1 | 6 | 0 | 6
+6 | TK NEGERI SERUNI SIDOTOPO | Kenjeran | 20 | 2 | 22 | 8 | 1 | 9
+7 | KB NEGERI SERUNI SIDOTOPO | Kenjeran | 11 | 1 | 12 | 0 | 0 | 0
+8 | TPA NEGERI SERUNI SIDOTOPO | Kenjeran | 10 | 0 | 10 | 0 | 0 | 0

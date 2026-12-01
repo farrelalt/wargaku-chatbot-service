@@ -1,0 +1,102 @@
+$(function() {
+
+  $('.modal').modal();
+  $('.tooltipped').tooltip();
+
+  $(".select2").select2({
+          dropdownAutoWidth: true,
+          width: '100%',
+   });
+   $('.datepicker').datepicker();
+  
+});
+
+function view_page (id, url, keterangan,keterangan_2, method, id_tabel, data) {
+    $('#isi_modal').html('<div class="progress"><div class="indeterminate"></div></div>');
+    $('#ini_modal').modal('open');
+    $.ajax({
+        url: url,
+        type: method,
+        data: data,
+        success: function(data) {
+    		$('#isi_modal').html(data);
+        },error:function (exception) {
+        	swal({
+				title: 'Error',
+				 text: "Gagal, "+exception.statusText+" !!",
+				icon: 'error'
+			});
+    		$('#ini_modal').modal('close');
+
+        }
+    });
+}
+
+function action_page (id, url, keterangan, keterangan_2, method, id_tabel ,data) {
+    
+    swal({
+		title: "Apakah anda yakin "+keterangan+"?",
+		text: keterangan_2,
+		icon: 'warning',
+		buttons: {
+			cancel: 'Tidak',
+			confirm: {
+			    text: "Iya",
+			    value: true,
+			    visible: true,
+			    className: "",
+			    closeModal: false
+			  }
+		},
+		closeOnEsc: false,
+		closeOnClickOutside: false,
+
+	}).then(function (willDelete) {
+		if (willDelete) {
+		    $.ajax({
+		        url: url,
+		        type: method,
+		        data: data,
+		        success: function(data) {
+    				$('#ini_modal').modal('open');
+    				$('#ini_modal').modal('close');
+		        	swal({
+						title: 'Sukses',
+						 text: data.keterangan,
+						icon: 'success'
+					});
+					if(id_tabel != ''){
+						$('#'+id_tabel).DataTable().ajax.reload();
+					}
+					if(data.url_next){
+						location.href = data.url_next; 
+					}
+		        },error:function (exception) {
+		        	var galat = exception.statusText;
+		        	console.log(exception);
+		        	if(exception.responseJSON != ''){
+		        		galat = exception.responseJSON.message ;
+		        	}
+		        	swal({
+						title: 'Error',
+						 text: "Gagal, "+galat+" !!",
+						icon: 'error'
+					});
+    				$('#ini_modal').modal('close');
+					swal.stopLoading();
+					swal.close();
+		        }
+		   });
+		} else {
+			swal("", {
+				title: 'Cancelled',
+				icon: "error",
+			});
+		}
+	});
+    
+}
+
+function view_file (link) {
+	window.open(link, "Lampiran", "width=600,height=600");
+}

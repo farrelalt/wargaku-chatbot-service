@@ -1,0 +1,10 @@
+# Evaluasi RAGAS. Versi dikunci karena API RAGAS sering berubah (diuji impor-nya dengan set ini).
+-r requirements.txt
+ragas==0.2.15
+langchain==0.3.*
+langchain-core==0.3.*
+langchain-community==0.3.*
+langchain-openai==0.3.*
+# hanya jika JUDGE_EMBEDDING=bge-m3 (embedding penilai lokal):
+langchain-huggingface>=0.1
+sentence-transformers>=3.0

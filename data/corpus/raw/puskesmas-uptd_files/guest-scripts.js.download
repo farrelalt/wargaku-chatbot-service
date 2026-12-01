@@ -1,0 +1,190 @@
+(function () {
+    var pageLoader = document.getElementById('pageLoader');
+    var pageLoaderLogo = document.getElementById('pageLoaderLogo');
+    var navbarLogo = document.getElementById('navbarLogo');
+    var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var loaderMaxHideTimer = null;
+    var LOADER_MAX_MS = 8000;
+
+    var syncLoaderLogo = function () {
+        if (!pageLoaderLogo || !navbarLogo) {
+            return;
+        }
+        pageLoaderLogo.src = navbarLogo.src || navbarLogo.dataset.logoScrolled || pageLoaderLogo.src;
+    };
+
+    var clearLoaderTimer = function () {
+        if (loaderMaxHideTimer) {
+            clearTimeout(loaderMaxHideTimer);
+            loaderMaxHideTimer = null;
+        }
+    };
+
+    var showPageLoader = function () {
+        if (prefersReducedMotion) {
+            return;
+        }
+        syncLoaderLogo();
+        if (pageLoader) {
+            pageLoader.classList.add('is-active');
+        }
+        document.body.classList.add('page-is-loading');
+
+        clearLoaderTimer();
+        loaderMaxHideTimer = setTimeout(function () {
+            hidePageLoader();
+        }, LOADER_MAX_MS);
+    };
+
+    var hidePageLoader = function () {
+        clearLoaderTimer();
+        sessionStorage.removeItem('pageLoading');
+        if (pageLoader) {
+            pageLoader.classList.remove('is-active');
+        }
+        document.body.classList.remove('page-is-loading');
+    };
+
+    var isInternalNavigationLink = function (link) {
+        if (!link || !link.href) {
+            return false;
+        }
+
+        if (link.target === '_blank' || link.hasAttribute('download')) {
+            return false;
+        }
+
+        var href = link.getAttribute('href');
+        if (!href || href.charAt(0) === '#' || href.indexOf('javascript:') === 0) {
+            return false;
+        }
+
+        if (link.origin && link.origin !== window.location.origin) {
+            return false;
+        }
+
+        try {
+            var targetUrl = new URL(link.href);
+            var currentUrl = new URL(window.location.href);
+
+            if (targetUrl.pathname === currentUrl.pathname && targetUrl.search === currentUrl.search) {
+                return false;
+            }
+        } catch (error) {
+            return false;
+        }
+
+        return true;
+    };
+
+    document.addEventListener('click', function (event) {
+        var link = event.target.closest('a');
+        if (!isInternalNavigationLink(link)) {
+            return;
+        }
+
+        sessionStorage.setItem('pageLoading', '1');
+        showPageLoader();
+    }, true);
+
+    var profileHeroModal = document.getElementById('profileHeroModal');
+    if (profileHeroModal) {
+        profileHeroModal.addEventListener('show.bs.modal', function (event) {
+            var button = event.relatedTarget;
+            var modalImage = document.getElementById('profileHeroModalImage');
+            var modalTitle = document.getElementById('profileHeroModalLabel');
+
+            if (!button || !modalImage) {
+                return;
+            }
+
+            modalImage.src = button.getAttribute('data-full-image') || '';
+            modalImage.alt = button.getAttribute('data-image-alt') || '';
+
+            if (modalTitle) {
+                modalTitle.textContent = button.getAttribute('data-image-alt') || 'Gambar';
+            }
+        });
+
+        profileHeroModal.addEventListener('hidden.bs.modal', function () {
+            var modalImage = document.getElementById('profileHeroModalImage');
+            if (modalImage) {
+                modalImage.src = '';
+                modalImage.alt = '';
+            }
+        });
+    }
+
+    window.addEventListener('pageshow', function () {
+        hidePageLoader();
+    });
+
+    window.addEventListener('DOMContentLoaded', function () {
+        hidePageLoader();
+
+        var navbarCollapsible = document.body.querySelector('#mainNav');
+        if (!navbarCollapsible) {
+            return;
+        }
+
+        navbarLogo = document.getElementById('navbarLogo');
+        var isHomePage = document.body.classList.contains('guest-home-page');
+
+        var updateNavbarLogo = function () {
+            if (!navbarLogo) {
+                return;
+            }
+
+            var logoTop = navbarLogo.dataset.logoTop;
+            var logoScrolled = navbarLogo.dataset.logoScrolled;
+            var useTopLogo = isHomePage
+                && window.scrollY === 0
+                && window.matchMedia('(min-width: 992px)').matches;
+
+            navbarLogo.src = useTopLogo ? logoTop : logoScrolled;
+        };
+
+        var navbarShrink = function () {
+            if (isHomePage) {
+                if (window.scrollY === 0) {
+                    navbarCollapsible.classList.remove('navbar-shrink');
+                } else {
+                    navbarCollapsible.classList.add('navbar-shrink');
+                }
+            } else {
+                navbarCollapsible.classList.add('navbar-shrink');
+            }
+
+            updateNavbarLogo();
+        };
+
+        navbarShrink();
+        document.addEventListener('scroll', navbarShrink);
+        window.addEventListener('resize', navbarShrink);
+
+        var navbarToggler = document.body.querySelector('.navbar-toggler');
+        var responsiveNavItems = [].slice.call(
+            document.querySelectorAll('#navbarResponsive .nav-link:not(.dropdown-toggle)')
+        );
+
+        responsiveNavItems.map(function (responsiveNavItem) {
+            responsiveNavItem.addEventListener('click', function () {
+                if (window.getComputedStyle(navbarToggler).display !== 'none') {
+                    navbarToggler.click();
+                }
+            });
+        });
+
+        var dropdownItems = [].slice.call(
+            document.querySelectorAll('#navbarResponsive .dropdown-item')
+        );
+
+        dropdownItems.map(function (dropdownItem) {
+            dropdownItem.addEventListener('click', function () {
+                if (window.getComputedStyle(navbarToggler).display !== 'none') {
+                    navbarToggler.click();
+                }
+            });
+        });
+    });
+})();

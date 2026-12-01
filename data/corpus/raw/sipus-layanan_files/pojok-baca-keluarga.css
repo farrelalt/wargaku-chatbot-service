@@ -1,0 +1,850 @@
+
+/* =========================================================
+   POJOK BACA KELUARGA - SIPUS
+   CodeIgniter 3
+   CSS khusus, tidak mengubah modul lain
+========================================================= */
+
+/* =========================================================
+   1. SECTION UTAMA
+========================================================= */
+
+#pojok-baca-keluarga {
+    padding: 0 20px 30px;
+    background: #ffffff;
+    font-family: inherit;
+}
+
+#pojok-baca-keluarga * {
+    box-sizing: border-box;
+}
+
+#pojok-baca-keluarga .pbk-shell {
+    max-width: 1500px;
+    margin: auto;
+
+    background: linear-gradient(
+        120deg,
+        #fff1e9 0%,
+        #fff8f4 52%,
+        #fdf0e9 100%
+    );
+
+    border-radius: 26px;
+    padding: 24px 16px;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   2. HEADER POJOK BACA KELUARGA
+========================================================= */
+
+#pojok-baca-keluarga .pbk-heading {
+    min-height: 120px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    position: relative;
+
+    padding: 0 30px 15px;
+    gap: 20px;
+}
+
+#pojok-baca-keluarga .pbk-heading-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    position: relative;
+    z-index: 2;
+
+    min-width: 0;
+}
+
+#pojok-baca-keluarga .pbk-heading-icon {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #ffcb45;
+    color: #292052;
+
+    font-size: 27px;
+
+    transform: rotate(-8deg);
+
+    box-shadow: 0 5px 0 rgba(212,132,11,.15);
+}
+
+#pojok-baca-keluarga .pbk-heading-titleline {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+#pojok-baca-keluarga h2 {
+    font-size: clamp(28px, 2.5vw, 43px);
+
+    font-weight: 850;
+    line-height: 1.12;
+    letter-spacing: -.5px;
+
+    color: #1d184f;
+    margin: 0;
+}
+
+#pojok-baca-keluarga .pbk-series {
+    display: inline-block;
+
+    border-radius: 30px;
+
+    background: #ffd8e3;
+    color: #e72c74;
+
+    padding: 8px 14px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+#pojok-baca-keluarga .pbk-heading p {
+    margin: 7px 0 0;
+
+    color: #3c3b71;
+
+    font-size: 15px;
+    line-height: 1.5;
+
+    max-width: 730px;
+}
+
+
+/* =========================================================
+   3. ILUSTRASI KELUARGA MEMBACA
+   MENGGUNAKAN GAMBAR PNG TRANSPARAN
+========================================================= */
+
+#pojok-baca-keluarga .pbk-family {
+
+    display: block;
+
+    width: min(35%, 420px);
+    max-width: 420px;
+
+    height: 145px;
+
+    object-fit: contain;
+    object-position: bottom right;
+
+    align-self: flex-end;
+
+    margin: -16px 0 -15px;
+
+    position: relative;
+    z-index: 1;
+
+    background: transparent !important;
+
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* =========================================================
+   4. GRID DUA BUKU
+========================================================= */
+
+#pojok-baca-keluarga .pbk-books {
+    display: grid;
+
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   5. KARTU BUKU
+========================================================= */
+
+#pojok-baca-keluarga .pbk-book {
+    min-width: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(170px, 43%)
+        minmax(0, 1fr);
+
+    gap: 17px;
+
+    border-top: 5px solid #e92a87;
+
+    background: #ffffff;
+
+    border-radius: 23px;
+
+    padding: 17px;
+
+    box-shadow:
+        0 10px 25px rgba(77,39,78,.10);
+
+    overflow: hidden;
+}
+
+/* Kartu Bunda */
+
+#pojok-baca-keluarga .pbk-bunda {
+    border-top-color: #9650b9;
+}
+
+
+/* =========================================================
+   6. AREA COVER BUKU
+========================================================= */
+
+#pojok-baca-keluarga .pbk-cover-surface {
+    background: linear-gradient(
+        145deg,
+        #ffe8f0,
+        #fff6f9
+    );
+
+    height: 100%;
+    min-height: 325px;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px 13px 44px;
+
+    position: relative;
+}
+
+#pojok-baca-keluarga
+.pbk-bunda .pbk-cover-surface {
+
+    background: linear-gradient(
+        145deg,
+        #f6e6f6,
+        #fff4fa
+    );
+}
+
+
+/* =========================================================
+   7. GAMBAR COVER
+========================================================= */
+
+#pojok-baca-keluarga .pbk-cover-surface img {
+
+    display: block;
+
+    width: auto;
+    max-width: 100%;
+
+    max-height: 310px;
+
+    object-fit: contain;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.18);
+}
+
+
+/* =========================================================
+   8. TOMBOL BACA FLIPBOOK
+========================================================= */
+
+#pojok-baca-keluarga .pbk-cover-cta {
+
+    position: absolute;
+
+    bottom: 14px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    min-width: 155px;
+
+    text-align: center;
+    white-space: nowrap;
+
+    padding: 9px 13px;
+
+    background: #ffffff;
+    color: #201c4f;
+
+    border-radius: 24px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    box-shadow:
+        0 6px 12px rgba(0,0,0,.11);
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   9. INFORMASI BUKU
+========================================================= */
+
+#pojok-baca-keluarga .pbk-book-content {
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+#pojok-baca-keluarga .pbk-book-label {
+
+    color: #e92a87;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    line-height: 1.3;
+    letter-spacing: .15px;
+}
+
+#pojok-baca-keluarga
+.pbk-bunda .pbk-book-label {
+
+    color: #842cba;
+}
+
+
+/* Judul Buku */
+
+#pojok-baca-keluarga h3 {
+
+    font-size: clamp(18px, 1.45vw, 24px);
+
+    line-height: 1.2;
+
+    margin: 7px 0 2px;
+
+    font-weight: 850;
+    color: #1c174d;
+}
+
+
+/* Penulis */
+
+#pojok-baca-keluarga .pbk-author {
+
+    font-size: 12px;
+
+    color: #5c5488;
+
+    margin: 0 0 9px;
+}
+
+
+/* Deskripsi */
+
+#pojok-baca-keluarga .pbk-description {
+
+    font-size: 13px;
+
+    line-height: 1.52;
+
+    color: #292754;
+
+    margin: 0 0 11px;
+
+    flex: 1;
+}
+
+
+/* =========================================================
+   10. STATISTIK BUKU
+========================================================= */
+
+#pojok-baca-keluarga .pbk-stats {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px 13px;
+
+    font-size: 11px;
+
+    color: #665c90;
+
+    margin: 0 0 14px;
+}
+
+#pojok-baca-keluarga .pbk-stats span {
+    white-space: nowrap;
+}
+
+#pojok-baca-keluarga .pbk-stats i {
+    margin-right: 4px;
+}
+
+
+/* =========================================================
+   11. TOMBOL BACA DAN ANIMASI
+========================================================= */
+
+#pojok-baca-keluarga .pbk-actions {
+
+    display: flex;
+
+    gap: 9px;
+
+    margin-bottom: 13px;
+}
+
+#pojok-baca-keluarga .pbk-button {
+
+    border: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    border-radius: 50px;
+
+    min-height: 39px;
+
+    padding: 8px 12px;
+
+    text-decoration: none;
+
+    font-weight: 800;
+    font-size: 12px;
+
+    text-align: center;
+
+    transition:
+        filter .2s,
+        transform .2s;
+}
+
+#pojok-baca-keluarga a.pbk-button:hover {
+
+    filter: brightness(.95);
+
+    transform: translateY(-2px);
+}
+
+
+/* Tombol baca Ayah */
+
+#pojok-baca-keluarga .pbk-read {
+
+    flex: 1.05;
+
+    background: #e92b84;
+    color: #ffffff;
+}
+
+
+/* Tombol baca Bunda */
+
+#pojok-baca-keluarga
+.pbk-bunda .pbk-read {
+
+    background: #934caf;
+}
+
+
+/* Tombol animasi */
+
+#pojok-baca-keluarga .pbk-watch {
+
+    flex: .95;
+
+    background: #ffc53d;
+
+    color: #251a42;
+}
+
+
+/* =========================================================
+   12. AREA UNDUHAN
+========================================================= */
+
+#pojok-baca-keluarga .pbk-download-title {
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    color: #342957;
+
+    border-top: 1px dashed #e2bad1;
+
+    padding-top: 10px;
+
+    margin-bottom: 8px;
+}
+
+#pojok-baca-keluarga .pbk-downloads {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 7px;
+}
+
+
+/* Kotak file */
+
+#pojok-baca-keluarga .pbk-download {
+
+    background: #fff6ed;
+
+    border: 1px solid #f3dac4;
+
+    border-radius: 12px;
+
+    min-width: 0;
+
+    padding: 8px 9px;
+
+    text-decoration: none;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 3px;
+
+    color: #201d4a;
+}
+
+
+/* =========================================================
+   13. LABEL FORMAT FILE
+========================================================= */
+
+#pojok-baca-keluarga .pbk-format {
+
+    display: inline-block;
+
+    background: #f0476a;
+
+    border-radius: 5px;
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    padding: 2px 7px;
+
+    line-height: 1.45;
+}
+
+
+/* EPUB */
+
+#pojok-baca-keluarga .pbk-format-epub {
+    background: #158977;
+}
+
+
+/* PDF */
+
+#pojok-baca-keluarga .pbk-format-pdf {
+    background: #ba163b;
+}
+
+
+/* Keterangan file */
+
+#pojok-baca-keluarga .pbk-download strong {
+
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+#pojok-baca-keluarga .pbk-download small {
+
+    font-size: 10px;
+    color: #82758f;
+}
+
+#pojok-baca-keluarga .pbk-unavailable {
+    cursor: default;
+}
+
+
+/* =========================================================
+   14. RESPONSIVE LAPTOP
+   MAX 1199PX
+========================================================= */
+
+@media (max-width: 1199px) {
+
+    #pojok-baca-keluarga .pbk-book {
+
+        grid-template-columns:
+            minmax(145px, 38%)
+            minmax(0, 1fr);
+
+        gap: 13px;
+        padding: 13px;
+    }
+
+    #pojok-baca-keluarga .pbk-description {
+        font-size: 12px;
+    }
+
+    #pojok-baca-keluarga .pbk-button {
+        font-size: 11px;
+    }
+}
+
+
+/* =========================================================
+   15. RESPONSIVE TABLET
+   MAX 991PX
+========================================================= */
+
+@media (max-width: 991px) {
+
+    #pojok-baca-keluarga .pbk-books {
+
+        grid-template-columns: 1fr;
+    }
+
+    #pojok-baca-keluarga .pbk-book {
+
+        grid-template-columns:
+            minmax(190px, 36%)
+            minmax(0, 1fr);
+    }
+
+    #pojok-baca-keluarga .pbk-description {
+        font-size: 14px;
+    }
+
+    #pojok-baca-keluarga .pbk-heading {
+        padding: 0 15px 18px;
+    }
+
+    #pojok-baca-keluarga .pbk-family {
+
+        width: 30%;
+        height: 120px;
+
+        object-position: bottom right;
+    }
+}
+
+
+/* =========================================================
+   16. RESPONSIVE HP
+   MAX 600PX
+========================================================= */
+
+@media (max-width: 600px) {
+
+    #pojok-baca-keluarga {
+
+        padding: 0 12px 25px;
+    }
+
+    #pojok-baca-keluarga .pbk-shell {
+
+        padding: 18px 12px;
+
+        border-radius: 18px;
+    }
+
+    #pojok-baca-keluarga .pbk-heading {
+
+        padding: 0 6px 20px;
+    }
+
+    #pojok-baca-keluarga .pbk-heading-icon {
+
+        width: 43px;
+        height: 43px;
+
+        flex-basis: 43px;
+
+        font-size: 20px;
+    }
+
+    #pojok-baca-keluarga .pbk-heading-main {
+        gap: 11px;
+    }
+
+    #pojok-baca-keluarga h2 {
+        font-size: 27px;
+    }
+
+    #pojok-baca-keluarga .pbk-heading p {
+        font-size: 12px;
+    }
+
+    #pojok-baca-keluarga .pbk-series {
+
+        font-size: 10px;
+
+        padding: 6px 10px;
+    }
+
+    /* Ilustrasi disembunyikan pada HP */
+
+    #pojok-baca-keluarga .pbk-family {
+        display: none;
+    }
+
+    /* Kartu satu kolom */
+
+    #pojok-baca-keluarga .pbk-book {
+
+        display: block;
+        padding: 12px;
+    }
+
+    #pojok-baca-keluarga .pbk-cover-surface {
+
+        min-height: 0;
+        height: auto;
+
+        padding: 18px 15px 49px;
+
+        margin-bottom: 15px;
+    }
+
+    #pojok-baca-keluarga .pbk-cover-surface img {
+        max-height: 290px;
+    }
+
+    #pojok-baca-keluarga h3 {
+        font-size: 22px;
+    }
+
+    #pojok-baca-keluarga .pbk-description {
+        font-size: 13px;
+    }
+
+    #pojok-baca-keluarga .pbk-actions {
+        flex-wrap: wrap;
+    }
+
+    #pojok-baca-keluarga .pbk-button {
+
+        min-width: 135px;
+        flex: 1;
+    }
+
+    #pojok-baca-keluarga .pbk-download strong {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================
+   PENYEMPURNAAN ILUSTRASI KELUARGA
+========================================= */
+
+@media (min-width: 992px) {
+
+    #pojok-baca-keluarga .pbk-family {
+        width: min(35%, 420px);
+        max-width: 420px;
+        height: 170px;
+        object-fit: contain;
+        object-position: bottom right;
+        margin: -20px 0 -15px;
+    }
+
+}
+
+@media (min-width: 601px) and (max-width: 991px) {
+
+    #pojok-baca-keluarga .pbk-family {
+        width: 30%;
+        height: 125px;
+        object-fit: contain;
+    }
+
+}
+
+/* =========================================================
+   17. POPUP FLIPBOOK BESAR - SIPUS
+   Fullscreen viewport dengan ruang tepi tipis
+   Tombol tutup hanya pada reader kiri atas
+========================================================= */
+
+.pbk-reader-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    background: rgba(15, 10, 25, .91);
+}
+
+.pbk-reader-modal[hidden] {
+    display: none !important;
+}
+
+.pbk-reader-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    height: calc(100vh - 12px);
+    height: calc(100dvh - 12px);
+    overflow: hidden;
+    border-radius: 9px;
+    background: #251b32;
+    box-shadow: 0 16px 60px rgba(0, 0, 0, .4);
+}
+
+#pbk-reader-frame {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: #251b32;
+}
+
+@media (max-width: 767px) {
+    .pbk-reader-modal { padding: 0; }
+    .pbk-reader-modal-content {
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        border-radius: 0;
+    }
+}

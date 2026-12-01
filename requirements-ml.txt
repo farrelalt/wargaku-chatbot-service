@@ -1,0 +1,5 @@
+# Model embedding M3-Embedding (BAAI/bge-m3). Unduhan model +/- 2,3 GB saat pertama dijalankan.
+-r requirements.txt
+FlagEmbedding>=1.2.10
+transformers>=4.40
+torch>=2.1
